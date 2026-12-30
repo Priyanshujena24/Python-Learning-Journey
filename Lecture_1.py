@@ -36,3 +36,36 @@ print(person_name)
 print(len(person_name))
 print(person_name.find('$'))
 
+#Conditional Statements
+a=4
+if (a>5):
+    print("a is eligible to apply for the job")
+elif (a==5):
+    print("a is  eligible but with certasin criteria to apply for the job")
+else:
+    print("a is not eligible to apply for the job")
+
+#Conditional statement questions practice 
+Marks=92
+if (Marks>=90):
+    print("Grade A")
+elif (Marks>=80):
+    print("Grade B")
+elif (Marks>=70):
+    print("Grade C")
+elif (Marks>=60):
+    print("Grade D")
+else:
+    print("Grade F")
+
+#Nested if else statements
+age=95
+if(age>=18):
+    if(age>=80):
+        print("You are not eligible to drive")
+    else:
+        print("You are eligible to drive")
+else:
+    print("You are not eligible to drive")
+
+
